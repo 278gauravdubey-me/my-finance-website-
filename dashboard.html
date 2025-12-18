@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | Finance & Stock Market</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📊 User Dashboard</h1>
+  <p>Welcome to your Finance & Stock Market learning space</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="#calculators">Calculators</a>
+  <a href="#charts">Charts</a>
+  <a href="#profile">Profile</a>
+  <a href="#" onclick="logout()">Logout</a>
+</nav>
+
+<!-- SUMMARY CARDS -->
+<section>
+  <h2>📌 Quick Overview</h2>
+
+  <div class="card">
+    <h3>💰 SIP Planning</h3>
+    <p>Plan long-term wealth using monthly investments.</p>
+  </div>
+
+  <div class="card">
+    <h3>🏦 EMI Management</h3>
+    <p>Understand and manage your loan repayments.</p>
+  </div>
+
+  <div class="card">
+    <h3>📈 Stock Market Learning</h3>
+    <p>Build strong fundamentals before investing.</p>
+  </div>
+</section>
+
+<!-- CALCULATORS -->
+<section id="calculators">
+  <h2>🧮 Your Calculators</h2>
+
+  <div class="card">
+    <p>✔ SIP Calculator available on Home page</p>
+    <p>✔ EMI Calculator available on Home page</p>
+    <a href="index.html"><button>Go to Calculators</button></a>
+  </div>
+</section>
+
+<!-- CHARTS -->
+<section id="charts">
+  <h2>📊 Investment Growth (Demo)</h2>
+  <div class="card">
+    <canvas id="growthChart"></canvas>
+  </div>
+</section>
+
+<!-- PROFILE -->
+<section id="profile">
+  <h2>👤 Profile</h2>
+  <div class="card">
+    <p><strong>Username:</strong> admin</p>
+    <p><strong>Account Type:</strong> Demo User</p>
+    <p><strong>Status:</strong> Learning Mode</p>
+  </div>
+</section>
+
+<footer>
+  <p>⚠️ Educational purpose only. Not financial advice.</p>
+  <p>© 2025 Finance & Stock Market Academy</p>
+</footer>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="charts.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

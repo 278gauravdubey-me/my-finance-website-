@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Finance, Business & Stock Market</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Finance & Stock Market Academy</h1>
+  <p>Learn Finance • Build Business • Invest Smartly</p>
+</header>
+
+<nav>
+  <a href="#articles">Articles</a>
+  <a href="#education">Learn</a>
+  <a href="#sip">SIP</a>
+  <a href="#emi">EMI</a>
+</nav>
+
+<!-- ARTICLES -->
+<section id="articles">
+  <h2>📚 Latest Articles</h2>
+
+  <div class="card">
+    <h3>What is Personal Finance?</h3>
+    <p>Personal finance means managing income, expenses, savings, and investments wisely.</p>
+  </div>
+
+  <div class="card">
+    <h3>Stock Market for Beginners</h3>
+    <p>Stock market helps companies raise money and investors grow wealth long-term.</p>
+  </div>
+
+  <div class="card">
+    <h3>Business vs Job</h3>
+    <p>A job gives stable income, business gives scalability but requires risk management.</p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>🎓 Stock Market Education</h2>
+
+  <div class="card">
+    <h3>Equity</h3>
+    <p>Ownership in a company through shares.</p>
+  </div>
+
+  <div class="card">
+    <h3>Mutual Funds</h3>
+    <p>Professionally managed investment funds.</p>
+  </div>
+
+  <div class="card">
+    <h3>Risk Management</h3>
+    <p>Diversify investments to reduce risk.</p>
+  </div>
+</section>
+
+<!-- SIP CALCULATOR -->
+<section id="sip">
+  <h2>📊 SIP Calculator</h2>
+
+  <input type="number" id="sipAmount" placeholder="Monthly Investment (₹)">
+  <input type="number" id="sipRate" placeholder="Expected Return (%)">
+  <input type="number" id="sipYears" placeholder="Years">
+
+  <button onclick="calculateSIP()">Calculate SIP</button>
+
+  <p id="sipResult"></p>
+</section>
+
+<!-- EMI CALCULATOR -->
+<section id="emi">
+  <h2>🏦 EMI Calculator</h2>
+
+  <input type="number" id="loanAmount" placeholder="Loan Amount (₹)">
+  <input type="number" id="loanRate" placeholder="Interest Rate (%)">
+  <input type="number" id="loanYears" placeholder="Loan Tenure (Years)">
+
+  <button onclick="calculateEMI()">Calculate EMI</button>
+  <p id="emiResult"></p>
+</section>
+
+<footer>
+  <p>
+    ⚠️ Disclaimer: This website is for educational purposes only.
+    It does not provide financial advice.
+  </p>
+  <p>© 2025 Finance & Stock Market Academy</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
